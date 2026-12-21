@@ -1,0 +1,107 @@
+{
+  "_note": "كل أجزاء السيارة في 17 فئة (قرار المالك 2026-12-11). المعرّفات العشر الأولى باقية كما هي؛ الجديدة: electronics، brakes، cooling، exhaust، fuel، safety، accessories. الأسماء الجديدة مفترضة بانتظار الكاتب. المعرّفات تطابق part_templates.json.",
+  "categories": [
+    {
+      "id": "engine",
+      "name": "مكينة",
+      "l10nKey": "catEngine",
+      "order": 1
+    },
+    {
+      "id": "gearbox",
+      "name": "قير",
+      "l10nKey": "catGearbox",
+      "order": 2
+    },
+    {
+      "id": "body",
+      "name": "بودي",
+      "l10nKey": "catBody",
+      "order": 3
+    },
+    {
+      "id": "lighting",
+      "name": "إضاءة",
+      "l10nKey": "catLighting",
+      "order": 4
+    },
+    {
+      "id": "electric",
+      "name": "كهرباء",
+      "l10nKey": "catElectrical",
+      "order": 5
+    },
+    {
+      "id": "electronics",
+      "name": "كمبيوتر وحساسات",
+      "l10nKey": "catElectronics",
+      "order": 6
+    },
+    {
+      "id": "mirrors_glass",
+      "name": "مرايا وزجاج",
+      "l10nKey": "catGlass",
+      "order": 7
+    },
+    {
+      "id": "suspension",
+      "name": "تعليق",
+      "l10nKey": "catSuspension",
+      "order": 8
+    },
+    {
+      "id": "brakes",
+      "name": "فرامل",
+      "l10nKey": "catBrakes",
+      "order": 9
+    },
+    {
+      "id": "cooling",
+      "name": "تبريد",
+      "l10nKey": "catCooling",
+      "order": 10
+    },
+    {
+      "id": "ac",
+      "name": "مكيف",
+      "l10nKey": "catAc",
+      "order": 11
+    },
+    {
+      "id": "interior",
+      "name": "داخلية",
+      "l10nKey": "catInterior",
+      "order": 12
+    },
+    {
+      "id": "wheels",
+      "name": "جنوط وكفرات",
+      "l10nKey": "catWheels",
+      "order": 13
+    },
+    {
+      "id": "exhaust",
+      "name": "عادم",
+      "l10nKey": "catExhaust",
+      "order": 14
+    },
+    {
+      "id": "fuel",
+      "name": "وقود",
+      "l10nKey": "catFuel",
+      "order": 15
+    },
+    {
+      "id": "safety",
+      "name": "الأيرباق والسلامة",
+      "l10nKey": "catSafety",
+      "order": 16
+    },
+    {
+      "id": "accessories",
+      "name": "إكسسوارات",
+      "l10nKey": "catAccessories",
+      "order": 17
+    }
+  ]
+}

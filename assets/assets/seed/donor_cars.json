@@ -1,0 +1,71 @@
+{
+ "_note": "السيارات التي دخلت التشاليح (السيارة أولاً، قرار المالك 2026-12-09). fitFrom/fitTo: نطاق الموديلات التي تناسبها قطع هذه السيارة (الافتراضي = السنة؛ هنا جيل السيارة، افتراض). كل قطعة من سيارة أم تشير إلى سيارة من هنا.",
+ "donorCars": [
+  {
+   "id": "dc_abufahad_camry16",
+   "yardId": "yard_abu_fahad",
+   "makeId": "toyota",
+   "modelId": "camry",
+   "year": 2016,
+   "note": "حادث أمامي، الخلف سليم",
+   "receivedAt": "2026-11-20",
+   "fitFrom": 2015,
+   "fitTo": 2017
+  },
+  {
+   "id": "dc_abufahad_camry19",
+   "yardId": "yard_abu_fahad",
+   "makeId": "toyota",
+   "modelId": "camry",
+   "year": 2019,
+   "note": "حادث خلفي",
+   "receivedAt": "2026-12-01",
+   "fitFrom": 2018,
+   "fitTo": 2023
+  },
+  {
+   "id": "dc_sahara_sonata18",
+   "yardId": "yard_sahara",
+   "makeId": "hyundai",
+   "modelId": "sonata",
+   "year": 2018,
+   "note": "حادث جانبي يسار",
+   "receivedAt": "2026-11-25",
+   "fitFrom": 2015,
+   "fitTo": 2019
+  },
+  {
+   "id": "dc_sahara_camry13",
+   "yardId": "yard_sahara",
+   "makeId": "toyota",
+   "modelId": "camry",
+   "year": 2013,
+   "note": "سيارة كاملة للتفكيك",
+   "receivedAt": "2026-11-10",
+   "fitFrom": 2012,
+   "fitTo": 2014
+  },
+  {
+   "id": "dc_nukhba_corolla15",
+   "yardId": "yard_nukhba",
+   "makeId": "toyota",
+   "modelId": "corolla",
+   "year": 2015,
+   "note": "المكينة سليمة، البودي مكسّر",
+   "receivedAt": "2026-11-28",
+   "fitFrom": 2014,
+   "fitTo": 2019
+  },
+  {
+   "id": "dc_shifa_altima17",
+   "yardId": "yard_shifa",
+   "makeId": "nissan",
+   "modelId": "altima",
+   "year": 2017,
+   "note": "حادث خلفي",
+   "receivedAt": "2026-12-03",
+   "fitFrom": 2016,
+   "fitTo": 2018
+  }
+ ]
+}

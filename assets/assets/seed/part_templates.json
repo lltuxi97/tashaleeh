@@ -1,0 +1,737 @@
+[
+  {
+    "id": "fender",
+    "name": "رفرف",
+    "group": "body",
+    "category": "body",
+    "side": "lr",
+    "synonyms": [
+      "جناح",
+      "فندر",
+      "رفرف أمامي"
+    ]
+  },
+  {
+    "id": "hood",
+    "name": "كبوت",
+    "group": "body",
+    "category": "body",
+    "side": "none",
+    "synonyms": [
+      "غطاء المكينة",
+      "بونيت",
+      "غطاء المحرك"
+    ]
+  },
+  {
+    "id": "bumper_front",
+    "name": "صدام أمامي",
+    "group": "body",
+    "category": "body",
+    "side": "none",
+    "synonyms": [
+      "بمبر أمامي",
+      "بمبر",
+      "بنبر",
+      "صدام قدام",
+      "صدامات",
+      "بمبرات"
+    ]
+  },
+  {
+    "id": "bumper_rear",
+    "name": "صدام خلفي",
+    "group": "body",
+    "category": "body",
+    "side": "none",
+    "synonyms": [
+      "بمبر خلفي",
+      "بمبر",
+      "بنبر",
+      "صدام ورا",
+      "صدامات",
+      "بمبرات"
+    ]
+  },
+  {
+    "id": "door_front",
+    "name": "باب أمامي",
+    "group": "body",
+    "category": "body",
+    "side": "lr",
+    "synonyms": [
+      "باب قدام",
+      "باب",
+      "أبواب"
+    ]
+  },
+  {
+    "id": "door_rear",
+    "name": "باب خلفي",
+    "group": "body",
+    "category": "body",
+    "side": "lr",
+    "synonyms": [
+      "باب ورا",
+      "باب",
+      "باب خلف",
+      "أبواب"
+    ]
+  },
+  {
+    "id": "quarter_panel",
+    "name": "ربع",
+    "group": "body",
+    "category": "body",
+    "side": "lr",
+    "synonyms": [
+      "ربع خلفي",
+      "رفرف خلفي",
+      "جناح خلفي"
+    ]
+  },
+  {
+    "id": "trunk_lid",
+    "name": "شنطة",
+    "group": "body",
+    "category": "body",
+    "side": "none",
+    "synonyms": [
+      "باب الشنطة",
+      "دكة",
+      "صندوق خلفي"
+    ]
+  },
+  {
+    "id": "grille",
+    "name": "شبك",
+    "group": "body",
+    "category": "accessories",
+    "side": "none",
+    "synonyms": [
+      "شبك أمامي",
+      "جريل",
+      "شباك"
+    ]
+  },
+  {
+    "id": "radiator_support",
+    "name": "دعامية",
+    "group": "body",
+    "category": "body",
+    "side": "none",
+    "synonyms": [
+      "دعامة",
+      "دعامة أمامية",
+      "دعامة صدام",
+      "عارضة"
+    ]
+  },
+  {
+    "id": "roof",
+    "name": "سقف",
+    "group": "body",
+    "category": "body",
+    "side": "none",
+    "synonyms": [
+      "صاج السقف",
+      "سطح"
+    ]
+  },
+  {
+    "id": "headlight",
+    "name": "شمعة",
+    "group": "body",
+    "category": "lighting",
+    "side": "lr",
+    "synonyms": [
+      "شمعه",
+      "ليت",
+      "مصباح",
+      "لمبة أمامية",
+      "كشاف",
+      "شمعات"
+    ]
+  },
+  {
+    "id": "taillight",
+    "name": "اسطب",
+    "group": "body",
+    "category": "lighting",
+    "side": "lr",
+    "synonyms": [
+      "ستوب",
+      "إشارة خلفية",
+      "لمبة خلفية",
+      "شمعة خلفية",
+      "اسطبات"
+    ]
+  },
+  {
+    "id": "fog_light",
+    "name": "ضباب",
+    "group": "body",
+    "category": "lighting",
+    "side": "lr",
+    "synonyms": [
+      "كشاف ضباب",
+      "شمعة ضباب",
+      "ضباب أمامي"
+    ]
+  },
+  {
+    "id": "mirror",
+    "name": "مراية",
+    "group": "body",
+    "category": "mirrors_glass",
+    "side": "lr",
+    "synonyms": [
+      "مرايه",
+      "مرآة",
+      "مراية جانبية",
+      "مرايات",
+      "مرايا"
+    ]
+  },
+  {
+    "id": "windshield",
+    "name": "زجاج أمامي",
+    "group": "body",
+    "category": "mirrors_glass",
+    "side": "none",
+    "synonyms": [
+      "قزاز أمامي",
+      "زجاج امامي",
+      "قزاز قدام"
+    ]
+  },
+  {
+    "id": "rear_glass",
+    "name": "زجاج خلفي",
+    "group": "body",
+    "category": "mirrors_glass",
+    "side": "none",
+    "synonyms": [
+      "قزاز خلفي",
+      "زجاج الشنطة",
+      "قزاز ورا"
+    ]
+  },
+  {
+    "id": "rims",
+    "name": "جنوط",
+    "group": "body",
+    "category": "wheels",
+    "side": "none",
+    "synonyms": [
+      "جنط",
+      "رنق",
+      "رنقات"
+    ]
+  },
+  {
+    "id": "tires",
+    "name": "كفرات",
+    "group": "body",
+    "category": "wheels",
+    "side": "none",
+    "synonyms": [
+      "كفر",
+      "تاير",
+      "إطار",
+      "عجلات"
+    ]
+  },
+  {
+    "id": "engine",
+    "name": "مكينة",
+    "group": "mech",
+    "category": "engine",
+    "side": "none",
+    "synonyms": [
+      "محرك",
+      "موتور",
+      "مكينه",
+      "ماكينة"
+    ]
+  },
+  {
+    "id": "cylinder_head",
+    "name": "راس مكينة",
+    "group": "mech",
+    "category": "engine",
+    "side": "none",
+    "synonyms": [
+      "رأس مكينة",
+      "سلندر",
+      "وجه مكينة"
+    ]
+  },
+  {
+    "id": "turbo",
+    "name": "تيربو",
+    "group": "mech",
+    "category": "engine",
+    "side": "none",
+    "synonyms": [
+      "توربو",
+      "تربو",
+      "شاحن"
+    ]
+  },
+  {
+    "id": "gearbox",
+    "name": "قير",
+    "group": "mech",
+    "category": "gearbox",
+    "side": "none",
+    "synonyms": [
+      "فتيس",
+      "جير",
+      "ناقل حركة",
+      "قير أوتوماتيك"
+    ]
+  },
+  {
+    "id": "differential",
+    "name": "دفرنس",
+    "group": "mech",
+    "category": "gearbox",
+    "side": "none",
+    "synonyms": [
+      "ديفرنس",
+      "دفرنص",
+      "تفاضلي"
+    ]
+  },
+  {
+    "id": "axle",
+    "name": "عكس",
+    "group": "mech",
+    "category": "gearbox",
+    "side": "lr",
+    "synonyms": [
+      "عكوس",
+      "عكس أمامي",
+      "عمود دفع"
+    ]
+  },
+  {
+    "id": "radiator",
+    "name": "ردتر",
+    "group": "mech",
+    "category": "cooling",
+    "side": "none",
+    "synonyms": [
+      "ردّيتر",
+      "رديتر",
+      "راديتر",
+      "ثلاجة",
+      "مبرّد",
+      "رديترات",
+      "ردترات"
+    ]
+  },
+  {
+    "id": "cooling_fan",
+    "name": "مروحة",
+    "group": "mech",
+    "category": "cooling",
+    "side": "none",
+    "synonyms": [
+      "فان",
+      "مروحة الردتر",
+      "مروحة تبريد"
+    ]
+  },
+  {
+    "id": "fuel_pump",
+    "name": "طرمبة بنزين",
+    "group": "mech",
+    "category": "fuel",
+    "side": "none",
+    "synonyms": [
+      "بومبة بنزين",
+      "مضخة وقود",
+      "طرمبة"
+    ]
+  },
+  {
+    "id": "exhaust",
+    "name": "عادم",
+    "group": "mech",
+    "category": "exhaust",
+    "side": "none",
+    "synonyms": [
+      "شكمان",
+      "كاتم صوت",
+      "ماسورة عادم"
+    ]
+  },
+  {
+    "id": "alternator",
+    "name": "دينمو",
+    "group": "mech",
+    "category": "electric",
+    "side": "none",
+    "synonyms": [
+      "مولد",
+      "دينمو شحن",
+      "دينمو الشحن",
+      "دينموات"
+    ]
+  },
+  {
+    "id": "starter",
+    "name": "سلف",
+    "group": "mech",
+    "category": "electric",
+    "side": "none",
+    "synonyms": [
+      "ستارتر",
+      "مارش",
+      "سلف التشغيل"
+    ]
+  },
+  {
+    "id": "ecu",
+    "name": "كمبيوتر",
+    "group": "mech",
+    "category": "electronics",
+    "side": "none",
+    "synonyms": [
+      "كمبيوتر المكينة",
+      "دماغ",
+      "وحدة التحكم"
+    ]
+  },
+  {
+    "id": "battery",
+    "name": "بطارية",
+    "group": "mech",
+    "category": "electric",
+    "side": "none",
+    "synonyms": [
+      "بطاريه",
+      "بطارية سيارة"
+    ]
+  },
+  {
+    "id": "screen",
+    "name": "شاشة",
+    "group": "mech",
+    "category": "electronics",
+    "side": "none",
+    "synonyms": [
+      "شاشه",
+      "راديو",
+      "شاشة وسط"
+    ]
+  },
+  {
+    "id": "dashboard",
+    "name": "طبلون",
+    "group": "mech",
+    "category": "interior",
+    "side": "none",
+    "synonyms": [
+      "تابلوه",
+      "داشبورد",
+      "تابلو"
+    ]
+  },
+  {
+    "id": "instrument_cluster",
+    "name": "عدادات",
+    "group": "mech",
+    "category": "interior",
+    "side": "none",
+    "synonyms": [
+      "عداد",
+      "لوحة العدادات",
+      "عداد السرعة"
+    ]
+  },
+  {
+    "id": "seats",
+    "name": "كراسي",
+    "group": "mech",
+    "category": "interior",
+    "side": "none",
+    "synonyms": [
+      "كرسي",
+      "مقاعد",
+      "مقعد"
+    ]
+  },
+  {
+    "id": "airbags",
+    "name": "أكياس الهواء",
+    "group": "mech",
+    "category": "safety",
+    "side": "none",
+    "synonyms": [
+      "ايرباق",
+      "كيس هواء",
+      "وسادة هوائية"
+    ]
+  },
+  {
+    "id": "control_arms",
+    "name": "مقصات",
+    "group": "mech",
+    "category": "suspension",
+    "side": "none",
+    "synonyms": [
+      "مقص",
+      "ذراع",
+      "أذرع التحكم"
+    ]
+  },
+  {
+    "id": "shocks",
+    "name": "مساعدات",
+    "group": "mech",
+    "category": "suspension",
+    "side": "none",
+    "synonyms": [
+      "مساعد",
+      "شوكات",
+      "ماص صدمات"
+    ]
+  },
+  {
+    "id": "steering_rack",
+    "name": "دركسون",
+    "group": "mech",
+    "category": "suspension",
+    "side": "none",
+    "synonyms": [
+      "علبة الدركسون",
+      "جير الدركسون",
+      "علبة التوجيه"
+    ]
+  },
+  {
+    "id": "ac_compressor",
+    "name": "كمبروسر مكيف",
+    "group": "mech",
+    "category": "ac",
+    "side": "none",
+    "synonyms": [
+      "كمبروسر",
+      "كمبريسر",
+      "مضخة المكيف",
+      "كمبروسرات"
+    ]
+  },
+  {
+    "id": "ac_condenser",
+    "name": "مكثف مكيف",
+    "group": "mech",
+    "category": "ac",
+    "side": "none",
+    "synonyms": [
+      "مكثف",
+      "ردتر المكيف",
+      "كوندنسر"
+    ]
+  },
+  {
+    "id": "wiring_harness",
+    "name": "ضفيرة",
+    "group": "mech",
+    "category": "electric",
+    "side": "none",
+    "synonyms": [
+      "ضفائر",
+      "أسلاك",
+      "شبكة كهرب",
+      "ضفيرة المكينة"
+    ]
+  },
+  {
+    "id": "sensors",
+    "name": "حساسات",
+    "group": "mech",
+    "category": "electronics",
+    "side": "none",
+    "synonyms": [
+      "حساس",
+      "سنسر",
+      "حساسات بارك",
+      "حساس أكسجين"
+    ]
+  },
+  {
+    "id": "camera",
+    "name": "كاميرا خلفية",
+    "group": "mech",
+    "category": "electronics",
+    "side": "none",
+    "synonyms": [
+      "كاميرا",
+      "كاميرا ريوس",
+      "كاميرات"
+    ]
+  },
+  {
+    "id": "brake_discs",
+    "name": "هوبات",
+    "group": "mech",
+    "category": "brakes",
+    "side": "none",
+    "synonyms": [
+      "هوب",
+      "ديسك",
+      "دسكات",
+      "أقراص فرامل"
+    ]
+  },
+  {
+    "id": "brake_pads",
+    "name": "فحمات",
+    "group": "mech",
+    "category": "brakes",
+    "side": "none",
+    "synonyms": [
+      "فحمة",
+      "تيل",
+      "تيل فرامل"
+    ]
+  },
+  {
+    "id": "abs_unit",
+    "name": "وحدة ABS",
+    "group": "mech",
+    "category": "brakes",
+    "side": "none",
+    "synonyms": [
+      "ABS",
+      "اي بي اس",
+      "طرمبة ABS",
+      "كمبيوتر الفرامل"
+    ]
+  },
+  {
+    "id": "water_pump",
+    "name": "طرمبة ماء",
+    "group": "mech",
+    "category": "cooling",
+    "side": "none",
+    "synonyms": [
+      "مضخة ماء",
+      "طرمبة موية",
+      "بومبة ماء"
+    ]
+  },
+  {
+    "id": "ac_evaporator",
+    "name": "ثلاجة مكيف",
+    "group": "mech",
+    "category": "ac",
+    "side": "none",
+    "synonyms": [
+      "ثلاجة",
+      "مبخر",
+      "ايفابوريتر"
+    ]
+  },
+  {
+    "id": "seat_belts",
+    "name": "أحزمة",
+    "group": "mech",
+    "category": "interior",
+    "side": "none",
+    "synonyms": [
+      "حزام",
+      "حزام أمان",
+      "أحزمة أمان"
+    ]
+  },
+  {
+    "id": "upholstery",
+    "name": "فرش",
+    "group": "mech",
+    "category": "interior",
+    "side": "none",
+    "synonyms": [
+      "فرش سقف",
+      "تنجيد",
+      "فرش أرضية",
+      "موكيت"
+    ]
+  },
+  {
+    "id": "muffler",
+    "name": "دبة عادم",
+    "group": "mech",
+    "category": "exhaust",
+    "side": "none",
+    "synonyms": [
+      "دبة",
+      "كاتم",
+      "علبة شكمان"
+    ]
+  },
+  {
+    "id": "fuel_tank",
+    "name": "خزان بنزين",
+    "group": "mech",
+    "category": "fuel",
+    "side": "none",
+    "synonyms": [
+      "خزان",
+      "تانكي",
+      "خزان وقود"
+    ]
+  },
+  {
+    "id": "injectors",
+    "name": "بخاخات",
+    "group": "mech",
+    "category": "fuel",
+    "side": "none",
+    "synonyms": [
+      "بخاخ",
+      "انجكشن",
+      "رشاشات"
+    ]
+  },
+  {
+    "id": "airbag_module",
+    "name": "كمبيوتر الأيربق",
+    "group": "mech",
+    "category": "safety",
+    "side": "none",
+    "synonyms": [
+      "حساس أيربق",
+      "وحدة الأيربق",
+      "كمبيوتر الإيرباق"
+    ]
+  },
+  {
+    "id": "spoiler",
+    "name": "سبويلر",
+    "group": "body",
+    "category": "accessories",
+    "side": "none",
+    "synonyms": [
+      "جناح شنطة",
+      "سبويلر خلفي"
+    ]
+  },
+  {
+    "id": "emblems",
+    "name": "شعارات",
+    "group": "body",
+    "category": "accessories",
+    "side": "none",
+    "synonyms": [
+      "شعار",
+      "لوقو",
+      "علامة",
+      "شعار الشركة"
+    ]
+  }
+]

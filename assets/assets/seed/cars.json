@@ -1,0 +1,117 @@
+{
+  "_note": "11 ماركة و57 موديلاً. ترتيب الشعبية ونطاقات السنوات (افتراض) تُراجع من مصدر مبيعات سعودي. السنوات تُشتق من النطاق ولا تُخزَّن.",
+  "makes": [
+    {
+      "id": "toyota", "nameAr": "تويوتا", "nameEn": "Toyota", "rank": 1,
+      "models": [
+        { "id": "camry", "nameAr": "كامري", "nameEn": "Camry", "fromYear": 2002, "toYear": 2026 },
+        { "id": "corolla", "nameAr": "كورولا", "nameEn": "Corolla", "fromYear": 2003, "toYear": 2026 },
+        { "id": "landcruiser", "nameAr": "لاندكروزر", "nameEn": "Land Cruiser", "fromYear": 1998, "toYear": 2026 },
+        { "id": "hilux", "nameAr": "هايلكس", "nameEn": "Hilux", "fromYear": 2005, "toYear": 2026 },
+        { "id": "yaris", "nameAr": "يارس", "nameEn": "Yaris", "fromYear": 2006, "toYear": 2026 },
+        { "id": "prado", "nameAr": "برادو", "nameEn": "Prado", "fromYear": 2003, "toYear": 2026 },
+        { "id": "avalon", "nameAr": "أفالون", "nameEn": "Avalon", "fromYear": 2005, "toYear": 2022 },
+        { "id": "fortuner", "nameAr": "فورتشنر", "nameEn": "Fortuner", "fromYear": 2005, "toYear": 2026 },
+        { "id": "prius", "nameAr": "بريوس", "nameEn": "Prius", "fromYear": 2010, "toYear": 2022 }
+      ]
+    },
+    {
+      "id": "hyundai", "nameAr": "هيونداي", "nameEn": "Hyundai", "rank": 2,
+      "models": [
+        { "id": "elantra", "nameAr": "إلنترا", "nameEn": "Elantra", "fromYear": 2007, "toYear": 2026 },
+        { "id": "sonata", "nameAr": "سوناتا", "nameEn": "Sonata", "fromYear": 2006, "toYear": 2026 },
+        { "id": "accent", "nameAr": "أكسنت", "nameEn": "Accent", "fromYear": 2006, "toYear": 2026 },
+        { "id": "tucson", "nameAr": "توسان", "nameEn": "Tucson", "fromYear": 2005, "toYear": 2026 },
+        { "id": "santafe", "nameAr": "سنتافي", "nameEn": "Santa Fe", "fromYear": 2007, "toYear": 2026 },
+        { "id": "genesis", "nameAr": "جينيسيس", "nameEn": "Genesis", "fromYear": 2009, "toYear": 2016 }
+      ]
+    },
+    {
+      "id": "nissan", "nameAr": "نيسان", "nameEn": "Nissan", "rank": 3,
+      "models": [
+        { "id": "altima", "nameAr": "ألتيما", "nameEn": "Altima", "fromYear": 2007, "toYear": 2026 },
+        { "id": "sunny", "nameAr": "صني", "nameEn": "Sunny", "fromYear": 2007, "toYear": 2026 },
+        { "id": "patrol", "nameAr": "باترول", "nameEn": "Patrol", "fromYear": 2010, "toYear": 2026 },
+        { "id": "maxima", "nameAr": "ماكسيما", "nameEn": "Maxima", "fromYear": 2009, "toYear": 2023 },
+        { "id": "xtrail", "nameAr": "إكس تريل", "nameEn": "X-Trail", "fromYear": 2008, "toYear": 2026 }
+      ]
+    },
+    {
+      "id": "ford", "nameAr": "فورد", "nameEn": "Ford", "rank": 4,
+      "models": [
+        { "id": "taurus", "nameAr": "توروس", "nameEn": "Taurus", "fromYear": 2010, "toYear": 2019 },
+        { "id": "explorer", "nameAr": "إكسبلورر", "nameEn": "Explorer", "fromYear": 2011, "toYear": 2026 },
+        { "id": "expedition", "nameAr": "إكسبيدشن", "nameEn": "Expedition", "fromYear": 2007, "toYear": 2026 },
+        { "id": "f150", "nameAr": "إف 150", "nameEn": "F-150", "fromYear": 2009, "toYear": 2026 },
+        { "id": "edge", "nameAr": "إيدج", "nameEn": "Edge", "fromYear": 2011, "toYear": 2024 }
+      ]
+    },
+    {
+      "id": "chevrolet", "nameAr": "شيفروليه", "nameEn": "Chevrolet", "rank": 5,
+      "models": [
+        { "id": "tahoe", "nameAr": "تاهو", "nameEn": "Tahoe", "fromYear": 2007, "toYear": 2026 },
+        { "id": "suburban", "nameAr": "سوبربان", "nameEn": "Suburban", "fromYear": 2007, "toYear": 2026 },
+        { "id": "silverado", "nameAr": "سلفرادو", "nameEn": "Silverado", "fromYear": 2007, "toYear": 2026 },
+        { "id": "impala", "nameAr": "إمبالا", "nameEn": "Impala", "fromYear": 2006, "toYear": 2020 },
+        { "id": "malibu", "nameAr": "ماليبو", "nameEn": "Malibu", "fromYear": 2008, "toYear": 2024 }
+      ]
+    },
+    {
+      "id": "kia", "nameAr": "كيا", "nameEn": "Kia", "rank": 6,
+      "models": [
+        { "id": "cerato", "nameAr": "سيراتو", "nameEn": "Cerato", "fromYear": 2009, "toYear": 2026 },
+        { "id": "optima", "nameAr": "أوبتيما", "nameEn": "Optima", "fromYear": 2011, "toYear": 2020 },
+        { "id": "sportage", "nameAr": "سبورتاج", "nameEn": "Sportage", "fromYear": 2011, "toYear": 2026 },
+        { "id": "sorento", "nameAr": "سورينتو", "nameEn": "Sorento", "fromYear": 2010, "toYear": 2026 },
+        { "id": "rio", "nameAr": "ريو", "nameEn": "Rio", "fromYear": 2012, "toYear": 2023 }
+      ]
+    },
+    {
+      "id": "lexus", "nameAr": "لكزس", "nameEn": "Lexus", "rank": 7,
+      "models": [
+        { "id": "es", "nameAr": "إي إس", "nameEn": "ES", "fromYear": 2007, "toYear": 2026 },
+        { "id": "ls", "nameAr": "إل إس", "nameEn": "LS", "fromYear": 2007, "toYear": 2026 },
+        { "id": "lx", "nameAr": "إل إكس", "nameEn": "LX", "fromYear": 2008, "toYear": 2026 },
+        { "id": "rx", "nameAr": "آر إكس", "nameEn": "RX", "fromYear": 2009, "toYear": 2026 },
+        { "id": "is", "nameAr": "آي إس", "nameEn": "IS", "fromYear": 2006, "toYear": 2024 }
+      ]
+    },
+    {
+      "id": "honda", "nameAr": "هوندا", "nameEn": "Honda", "rank": 8,
+      "models": [
+        { "id": "accord", "nameAr": "أكورد", "nameEn": "Accord", "fromYear": 2008, "toYear": 2026 },
+        { "id": "civic", "nameAr": "سيفيك", "nameEn": "Civic", "fromYear": 2006, "toYear": 2026 },
+        { "id": "crv", "nameAr": "سي آر في", "nameEn": "CR-V", "fromYear": 2007, "toYear": 2026 },
+        { "id": "city", "nameAr": "سيتي", "nameEn": "City", "fromYear": 2009, "toYear": 2026 },
+        { "id": "pilot", "nameAr": "بايلوت", "nameEn": "Pilot", "fromYear": 2009, "toYear": 2026 }
+      ]
+    },
+    {
+      "id": "gmc", "nameAr": "جي إم سي", "nameEn": "GMC", "rank": 9,
+      "models": [
+        { "id": "yukon", "nameAr": "يوكن", "nameEn": "Yukon", "fromYear": 2007, "toYear": 2026 },
+        { "id": "sierra", "nameAr": "سييرا", "nameEn": "Sierra", "fromYear": 2007, "toYear": 2026 },
+        { "id": "acadia", "nameAr": "أكاديا", "nameEn": "Acadia", "fromYear": 2008, "toYear": 2026 },
+        { "id": "terrain", "nameAr": "تيرين", "nameEn": "Terrain", "fromYear": 2010, "toYear": 2024 }
+      ]
+    },
+    {
+      "id": "mercedes", "nameAr": "مرسيدس", "nameEn": "Mercedes-Benz", "rank": 10,
+      "models": [
+        { "id": "cclass", "nameAr": "سي كلاس", "nameEn": "C-Class", "fromYear": 2008, "toYear": 2026 },
+        { "id": "eclass", "nameAr": "إي كلاس", "nameEn": "E-Class", "fromYear": 2010, "toYear": 2026 },
+        { "id": "sclass", "nameAr": "إس كلاس", "nameEn": "S-Class", "fromYear": 2007, "toYear": 2026 },
+        { "id": "gclass", "nameAr": "جي كلاس", "nameEn": "G-Class", "fromYear": 2010, "toYear": 2026 }
+      ]
+    },
+    {
+      "id": "mazda", "nameAr": "مازدا", "nameEn": "Mazda", "rank": 11,
+      "models": [
+        { "id": "mazda6", "nameAr": "مازدا 6", "nameEn": "Mazda6", "fromYear": 2008, "toYear": 2021 },
+        { "id": "mazda3", "nameAr": "مازدا 3", "nameEn": "Mazda3", "fromYear": 2009, "toYear": 2026 },
+        { "id": "cx5", "nameAr": "سي إكس 5", "nameEn": "CX-5", "fromYear": 2013, "toYear": 2026 },
+        { "id": "cx9", "nameAr": "سي إكس 9", "nameEn": "CX-9", "fromYear": 2008, "toYear": 2026 }
+      ]
+    }
+  ]
+}

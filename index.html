@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/tashaleeh/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="سوق قطع غيار السيارات المستعملة من التشاليح في السعودية">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="تشاليح">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>تشاليح</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0B1416">
+  <style>html{background:#0B1416}</style>
+</head>
+<body style="margin:0;background:#0B1416">
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script>
+    // الجوال يرسم بدقة 3x: نكتفي بـ 2x على الويب، أقل من نصف البكسلات بلا فرق واضح
+    (function () {
+      var real = window.devicePixelRatio || 1;
+      if (real > 2) Object.defineProperty(window, 'devicePixelRatio', { get: function () { return 2; } });
+    })();
+  </script>
+  <!-- انتقالة الفتح على الويب: نفس توقيت وشكل lib/core/widgets/app_opening.dart
+       (القصيرة 1.25 ثانية بسرعة 2.35/1.25، والكاملة أول تشغيل بعد التثبيت بس؛ التطبيق
+       يقرر ويمرر long)،
+       لكن كلها transform و opacity يحرّكها كرت الشاشة، فما تتقطع والتطبيق يُبنى وراها.
+       القطع تطلع وقت التحميل، والتجمع يبدأ لما يناديها التطبيق بـ openingPlay. -->
+  <style>
+    #op{position:fixed;inset:0;z-index:9;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+    #op *{position:absolute;pointer-events:none}
+    #op .g{inset:0;background:#0B1416;will-change:opacity}
+    #op i{left:50%;top:50%;width:0;height:0;will-change:transform,opacity}
+    #op b{width:0;height:0;transition:transform .22s ease-out}
+    #op i svg{left:-35px;top:-35px;width:70px;height:70px;overflow:visible;fill:none;stroke:#EEF4F2;stroke-width:1.03;stroke-linecap:round;stroke-linejoin:round;animation:opi .35s ease-out both,opb 2.4s ease-in-out .4s infinite alternate;will-change:transform,opacity}
+    #op .m,#op .m div,#op .m svg{will-change:transform,opacity}
+    #op .m svg{overflow:visible}
+    @keyframes opi{from{opacity:0}}
+    @keyframes opb{to{transform:translateY(-7px) rotate(5deg)}}
+    @media (prefers-reduced-motion:reduce){#op{display:none}}
+  </style>
+  <div id="op" aria-hidden="true"></div>
+  <script>
+    (function () {
+      var op = document.getElementById('op'), h = location.hash, gone = false;
+      var WORD = /*wordmark*/{ar:{w:2663,b:"M2358 -104L2385 -131L2410 -131Q2480 -131 2506.5 -145.5Q2533 -160 2533 -198Q2533 -214 2530.5 -238.5Q2528 -263 2521 -304L2505 -394L2603 -410L2617 -320Q2622 -286 2625 -253.5Q2628 -221 2628 -198Q2628 -96 2576 -48Q2524 0 2410 0L2358 0ZM1517 -104L1544 -131L1555 -131Q1600 -131 1623 -143.5Q1646 -156 1663 -191L1703 -273L1790 -231L1748 -148Q1776 -134 1804 -126Q1832 -118 1860 -118Q1904 -118 1924 -137.5Q1944 -157 1944 -206L1944 -273L2042 -273L2042 -206Q2042 -161 2055.5 -141Q2069 -121 2101 -121L2115 -121Q2144 -121 2159 -141Q2174 -161 2174 -206L2174 -313L2272 -313L2272 -206Q2272 -131 2347 -131L2385 -131L2385 -27L2358 0Q2285 0 2245.5 -27.5Q2206 -55 2195 -115L2189 -115Q2183 -49 2154.5 -18.5Q2126 12 2078 12Q1975 12 1956 -115L1950 -115Q1942 -51 1914 -19.5Q1886 12 1841 12Q1812 12 1782 1Q1752 -10 1709 -36L1685 -50Q1656 -19 1617 -9.5Q1578 0 1517 0ZM1516 0Q1417 0 1370.5 -44Q1324 -88 1324 -190L1324 -740L1431 -740L1431 -204Q1431 -161 1449.5 -146Q1468 -131 1513 -131L1544 -131L1544 -27L1517 0ZM951 -104L978 -131L1018 -131Q1058 -131 1073.5 -148Q1089 -165 1089 -201L1089 -740L1195 -740L1195 -201Q1195 -98 1154.5 -49.5Q1114 -1 1018 0L951 0ZM627 -104L654 -131L685 -131Q767 -131 767 -206L767 -353L865 -353L865 -206Q865 -131 940 -131L978 -131L978 -27L951 0Q874 0 833 -30Q792 -60 778 -124L773 -124Q760 -58 726.5 -29Q693 0 627 0ZM333 304Q188 304 107.5 230.5Q27 157 27 24Q27 -76 95 -150Q163 -224 317 -276L518 -343L518 -348L162 -358L162 -285L60 -285L60 -360Q60 -427 96 -458.5Q132 -490 209 -485L597 -461L597 -262L547 -246L547 -196Q547 -160 564.5 -145.5Q582 -131 623 -131L654 -131L654 -27L627 0Q539 -1 498.5 -43Q458 -85 458 -179L458 -219L364 -191Q299 -172 254 -153.5Q209 -135 181 -113Q153 -91 140 -64Q127 -37 127 -1L127 15Q127 91 176.5 131.5Q226 172 339 172Q408 172 470 146.5Q532 121 581 73L650 176Q588 239 507.5 271.5Q427 304 333 304Z",d:["M2605 -502Q2581 -502 2565.5 -516.5Q2550 -531 2550 -563Q2550 -596 2565.5 -610.5Q2581 -625 2605 -625L2622 -625Q2646 -625 2661.5 -610.5Q2677 -596 2677 -563Q2677 -531 2661.5 -516.5Q2646 -502 2622 -502Z","M2456 -502Q2432 -502 2416.5 -516.5Q2401 -531 2401 -563Q2401 -596 2416.5 -610.5Q2432 -625 2456 -625L2473 -625Q2497 -625 2512.5 -610.5Q2528 -596 2528 -563Q2528 -531 2512.5 -516.5Q2497 -502 2473 -502Z","M2059 -365Q2036 -365 2020.5 -379.5Q2005 -394 2005 -426Q2005 -459 2020.5 -473.5Q2036 -488 2059 -488L2077 -488Q2100 -488 2115.5 -473.5Q2131 -459 2131 -426Q2131 -394 2115.5 -379.5Q2100 -365 2077 -365Z","M1985 -503Q1961 -503 1946 -517.5Q1931 -532 1931 -564Q1931 -596 1946 -611Q1961 -626 1985 -626L2002 -626Q2026 -626 2041 -611Q2056 -596 2056 -564Q2056 -532 2041 -517.5Q2026 -503 2002 -503Z","M1910 -365Q1886 -365 1870.5 -379.5Q1855 -394 1855 -426Q1855 -459 1870.5 -473.5Q1886 -488 1910 -488L1927 -488Q1951 -488 1966.5 -473.5Q1982 -459 1982 -426Q1982 -394 1966.5 -379.5Q1951 -365 1927 -365Z","M882 210Q858 210 842.5 195.5Q827 181 827 149Q827 116 842.5 101.5Q858 87 882 87L899 87Q923 87 938.5 101.5Q954 116 954 149Q954 181 938.5 195.5Q923 210 899 210Z","M733 210Q709 210 693.5 195.5Q678 181 678 149Q678 116 693.5 101.5Q709 87 733 87L750 87Q774 87 789.5 101.5Q805 116 805 149Q805 181 789.5 195.5Q774 210 750 210Z"]},en:{w:4713,b:"M356 -581L356 0L224 0L224 -581L26 -581L26 -698L554 -698L554 -581ZM968 0Q926 0 901.5 -24.5Q877 -49 871 -90L865 -90Q852 -39 812 -13.5Q772 12 713 12Q633 12 590 -30Q547 -72 547 -142Q547 -223 605 -262.5Q663 -302 770 -302L859 -302L859 -340Q859 -384 836 -408Q813 -432 762 -432Q717 -432 689.5 -412.5Q662 -393 643 -366L567 -434Q596 -479 644 -506.5Q692 -534 771 -534Q877 -534 932 -486Q987 -438 987 -348L987 -102L1039 -102L1039 0ZM756 -81Q799 -81 829 -100Q859 -119 859 -156L859 -225L777 -225Q677 -225 677 -161L677 -144Q677 -112 697.5 -96.5Q718 -81 756 -81ZM1314 12Q1239 12 1188 -13.5Q1137 -39 1098 -84L1176 -160Q1205 -127 1239.5 -108Q1274 -89 1319 -89Q1365 -89 1385.5 -105Q1406 -121 1406 -149Q1406 -172 1391.5 -185.5Q1377 -199 1342 -204L1290 -211Q1205 -222 1160.5 -259.5Q1116 -297 1116 -369Q1116 -407 1130 -437.5Q1144 -468 1170 -489.5Q1196 -511 1232.5 -522.5Q1269 -534 1314 -534Q1352 -534 1381.5 -528.5Q1411 -523 1435 -512.5Q1459 -502 1479 -486.5Q1499 -471 1518 -452L1443 -377Q1420 -401 1388 -417Q1356 -433 1318 -433Q1276 -433 1257.5 -418Q1239 -403 1239 -379Q1239 -353 1254.5 -339.5Q1270 -326 1307 -320L1360 -313Q1529 -289 1529 -159Q1529 -121 1513.5 -89.5Q1498 -58 1470 -35.5Q1442 -13 1402.5 -0.5Q1363 12 1314 12ZM1642 -740L1770 -740L1770 -435L1775 -435Q1791 -477 1825.5 -505.5Q1860 -534 1921 -534Q2002 -534 2045 -481Q2088 -428 2088 -330L2088 0L1960 0L1960 -317Q1960 -373 1940 -401Q1920 -429 1874 -429Q1854 -429 1835.5 -423.5Q1817 -418 1802.5 -407.5Q1788 -397 1779 -381.5Q1770 -366 1770 -345L1770 0L1642 0ZM2614 0Q2572 0 2547.5 -24.5Q2523 -49 2517 -90L2511 -90Q2498 -39 2458 -13.5Q2418 12 2359 12Q2279 12 2236 -30Q2193 -72 2193 -142Q2193 -223 2251 -262.5Q2309 -302 2416 -302L2505 -302L2505 -340Q2505 -384 2482 -408Q2459 -432 2408 -432Q2363 -432 2335.5 -412.5Q2308 -393 2289 -366L2213 -434Q2242 -479 2290 -506.5Q2338 -534 2417 -534Q2523 -534 2578 -486Q2633 -438 2633 -348L2633 -102L2685 -102L2685 0ZM2402 -81Q2445 -81 2475 -100Q2505 -119 2505 -156L2505 -225L2423 -225Q2323 -225 2323 -161L2323 -144Q2323 -112 2343.5 -96.5Q2364 -81 2402 -81ZM2917 0Q2851 0 2820 -33Q2789 -66 2789 -126L2789 -740L2917 -740L2917 -102L2986 -102L2986 0ZM3294 12Q3236 12 3190.5 -7.5Q3145 -27 3113.5 -62.5Q3082 -98 3065 -148.5Q3048 -199 3048 -262Q3048 -324 3064.5 -374Q3081 -424 3112 -459.5Q3143 -495 3188 -514.5Q3233 -534 3290 -534Q3351 -534 3396 -513Q3441 -492 3470 -456Q3499 -420 3513.5 -372.5Q3528 -325 3528 -271L3528 -229L3181 -229L3181 -216Q3181 -159 3213 -124.5Q3245 -90 3308 -90Q3356 -90 3386.5 -110Q3417 -130 3441 -161L3510 -84Q3478 -39 3422.5 -13.5Q3367 12 3294 12ZM3292 -438Q3241 -438 3211 -404Q3181 -370 3181 -316L3181 -308L3395 -308L3395 -317Q3395 -371 3368.5 -404.5Q3342 -438 3292 -438ZM3852 12Q3794 12 3748.5 -7.5Q3703 -27 3671.5 -62.5Q3640 -98 3623 -148.5Q3606 -199 3606 -262Q3606 -324 3622.5 -374Q3639 -424 3670 -459.5Q3701 -495 3746 -514.5Q3791 -534 3848 -534Q3909 -534 3954 -513Q3999 -492 4028 -456Q4057 -420 4071.5 -372.5Q4086 -325 4086 -271L4086 -229L3739 -229L3739 -216Q3739 -159 3771 -124.5Q3803 -90 3866 -90Q3914 -90 3944.5 -110Q3975 -130 3999 -161L4068 -84Q4036 -39 3980.5 -13.5Q3925 12 3852 12ZM3850 -438Q3799 -438 3769 -404Q3739 -370 3739 -316L3739 -308L3953 -308L3953 -317Q3953 -371 3926.5 -404.5Q3900 -438 3850 -438ZM4199 -740L4327 -740L4327 -435L4332 -435Q4348 -477 4382.5 -505.5Q4417 -534 4478 -534Q4559 -534 4602 -481Q4645 -428 4645 -330L4645 0L4517 0L4517 -317Q4517 -373 4497 -401Q4477 -429 4431 -429Q4411 -429 4392.5 -423.5Q4374 -418 4359.5 -407.5Q4345 -397 4336 -381.5Q4327 -366 4327 -345L4327 0L4199 0Z",d:[]}}/*end*/;
+      var remove = function () { gone = true; op.remove(); };
+      window.openingSkip = remove;
+      window.openingPlay = function (x, y, en, size, baseline, top, textH, done, long, H) { if (gone) done(); else play(x, y, en, size, baseline, top, textH, done, long, H || 32); };
+      // رابط يفتح صفحة معيّنة: بلا انتقالة
+      if (h && h !== '#/') return remove();
+      // احتياط: التطبيق اشتغل وما نادانا
+      addEventListener('flutter-first-frame', function () { setTimeout(function () { if (!playing) remove(); }, 12000); });
+      var c = function (r, x, y) { x = x || 0; y = y || 0; return 'M' + (x - r) + ' ' + y + 'a' + r + ' ' + r + ' 0 1 0 ' + 2 * r + ' 0a' + r + ' ' + r + ' 0 1 0 ' + -2 * r + ' 0'; };
+      var b = function (x, y, w, h) { return 'M' + x + ' ' + y + 'h' + w + 'v' + h + 'h' + -w + 'z'; };
+      var l = function (x1, y1, x2, y2) { return 'M' + x1 + ' ' + y1 + 'L' + x2 + ' ' + y2; };
+      var i, a, P = [];
+      P[0] = c(14) + c(4);
+      for (i = 0; i < 5; i++) { a = i * Math.PI * 2 / 5 - Math.PI / 2; P[0] += l(Math.cos(a) * 4, Math.sin(a) * 4, Math.cos(a) * 14, Math.sin(a) * 14); }
+      P[1] = b(-14, -8, 28, 18) + b(-10, -12, 6, 4) + b(4, -12, 6, 4) + l(-10, 1, -4, 1) + l(4, 1, 10, 1) + l(7, -2, 7, 4);
+      P[2] = 'M-14-4Q0-13 14-7Q15 6 4 8L-8 8Q-14 4-14-4z' + c(4.5, 4, 0) + c(2.5, -6, 2);
+      P[3] = c(2.5, 0, -15) + l(0, -12, 0, -9) + b(-3, 11, 6, 5);
+      for (i = 0; i < 5; i++) P[3] += l(-7, -8 + i * 4, 7, -6 + i * 4);
+      P[4] = c(14) + c(7) + c(2.5);
+      for (i = 0; i < 6; i++) { a = i * Math.PI / 3; P[4] += c(.8, Math.cos(a) * 10.5, Math.sin(a) * 10.5); }
+      P[5] = b(-3, -16, 6, 10) + b(-6, -6, 12, 6) + b(-4, 0, 8, 9) + l(-4, 3, 4, 3) + l(-4, 6, 4, 6) + l(0, 9, 0, 12) + 'M4 9L4 15L-1 15';
+      P[6] = b(-15, -10, 30, 20) + l(-15, -6, 15, -6) + l(-15, 6, 15, 6) + l(-4, -10, -4, -13);
+      for (i = -10; i <= 10; i += 5) P[6] += l(i, -6, i, 6);
+      P[7] = 'M-13 13L-13-1L-3-13L13-13L13 13zM-8.5-1L-1-9.5L9.5-9.5L9.5-1z' + l(5, 4, 10, 4);
+      // نفس عرض معاينة الجوال في _PhonePreview
+      var W = innerWidth <= 430 ? innerWidth : 390, rx = Math.min(W * .36, 190), s = '<div class="g"></div>';
+      var cubicInOut = function (k) { return k < .5 ? 4 * k * k * k : 1 - Math.pow(2 - 2 * k, 3) / 2; };
+      var spot = function (i, k) {
+        var a = i * Math.PI / 4 + .3 + k * 1.6, d = rx * (.88 + (i % 3) * .1) * (1 - k);
+        return { x: Math.cos(a) * d, y: Math.sin(a) * d * 1.35, r: k * 2 + (i % 2 ? -.12 : .12) * (1 - k), s: 1 - k * 1.1 / 1.75 };
+      };
+      var css = function (o) { return 'translate(' + o.x.toFixed(2) + 'px,' + o.y.toFixed(2) + 'px) rotate(' + o.r.toFixed(3) + 'rad) scale(' + o.s.toFixed(3) + ')'; };
+      for (i = 0; i < 8; i++) s += '<i style="transform:' + css(spot(i, 0)) + '"><b><svg viewBox="-20 -20 40 40" style="animation-delay:' + i * 40 + 'ms,' + (350 + i * 130) + 'ms"><path d="' + P[i] + '"/></svg></b></i>';
+      op.innerHTML = s;
+      var bits = [].slice.call(op.querySelectorAll('i'));
+
+      // الإصبع يبعد القطع والتجمع ينتظره، والضغطة تتخطى
+      var held = false, skip = false, playing = false, start = null, downAt = 0, dx = 0, dy = 0, anims = [], t0 = 0;
+      var push = function (e) {
+        var cx = innerWidth / 2, cy = innerHeight / 2;
+        bits.forEach(function (el, n) {
+          var o = spot(n, 0), ax = cx + o.x - e.clientX, ay = cy + o.y - e.clientY, gap = Math.max(1, Math.hypot(ax, ay));
+          var f = held ? Math.max(0, 120 - gap) * .7 / gap : 0, c = Math.cos(-o.r), q = Math.sin(-o.r);
+          el.firstChild.style.transform = 'translate(' + (ax * c - ay * q) * f + 'px,' + (ax * q + ay * c) * f + 'px)';
+        });
+      };
+      op.onpointerdown = function (e) { held = true; downAt = e.timeStamp; dx = e.clientX; dy = e.clientY; push(e); };
+      op.onpointermove = function (e) { if (held) push(e); };
+      op.onpointerup = op.onpointercancel = function (e) {
+        if (!held) return;
+        held = false;
+        push(e);
+        if (e.type === 'pointerup' && e.timeStamp - downAt < 250 && Math.hypot(e.clientX - dx, e.clientY - dy) < 18) {
+          skip = true;
+          if (anims.length) hurry();
+        }
+        if (start) { var f = start; start = null; f(); }
+      };
+      var hurry = function () {
+        var left = END - (performance.now() - t0) * RATE, rate = Math.max(RATE, left / 450);
+        anims.forEach(function (a) { a.updatePlaybackRate(rate); });
+      };
+
+      // RATE: القصيرة أسرع بنفس نسبة الجوال (2.35/1.25)، فكل المراحل تبقى متناسبة
+      var END = 2000, RATE = 1, OUT = 'cubic-bezier(.215,.61,.355,1)', IO = 'cubic-bezier(.645,.045,.355,1)', ARR = 'cubic-bezier(.16,1,.3,1)';
+      function play(x, y, en, size, baseline, top, textH, done, long, H) {
+        if (playing) return;
+        playing = true;
+        RATE = long ? 1 : 2.35 / 1.25;
+        // الكلمة بمقاس كلمة الرأس (26 داخل H)، والترس والفجوة بنسبتهما القديمة للكلمة (32 و8 لكلمة 40)
+        var w = WORD[en ? 'en' : 'ar'], ww = w.w * size / 1000, u = size / 40, gd = 32 * u, row = gd + 8 * u + ww, has = x === x;
+        // الشعار ينرسم بمقاسه الكبير ويصغر وهو نازل، فيبقى حاد؛ وسط الشاشة بنفس حجمه القديم
+        var B = Math.min((en ? 1.4 : 1.8) * 40 / 26, (W - 48) / row), wx = en ? row - ww : 0, gx = en ? gd / 2 : row - gd / 2, dir = en ? 1 : -1;
+        // وسط الكلمة عن وسط الصف: هذا اللي يهبط على كلمة الرأس
+        var wc = wx + ww / 2 - row / 2;
+        var defs = '<linearGradient id="opw" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="' + top + '" y2="' + (top + textH * 1.5) + '"><stop stop-color="#EEF4F2"/><stop offset=".5" stop-color="#EEF4F2"/><stop offset="1" stop-color="#EEF4F2"/></linearGradient><linearGradient id="opg" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-16" y2="32"><stop stop-color="#fff"/><stop offset=".5" stop-color="#EEF4F2"/><stop offset="1" stop-color="#EEF4F2"/></linearGradient>';
+        var word = function (d, fill, left) { return '<svg style="left:' + -left * B + 'px;top:0;width:' + row * B + 'px;height:' + H * B + 'px" viewBox="0 0 ' + row + ' ' + H + '"><path fill="' + fill + '" transform="translate(' + wx + ' ' + baseline + ') scale(' + size / 1000 + ')" d="' + d + '"/></svg>'; };
+        // fill بتدرّج بإحداثيات الصف: نحط التحويل على القناع بدل المسار
+        var metal = function (left, id) { return '<svg style="left:' + -left * B + 'px;top:0;width:' + row * B + 'px;height:' + H * B + 'px" viewBox="0 0 ' + row + ' ' + H + '"><defs>' + (id ? defs : '') + '<clipPath id="opc' + id + '"><path transform="translate(' + wx + ' ' + baseline + ') scale(' + size / 1000 + ')" d="' + w.b + w.d.join('') + '"/></clipPath></defs><rect x="-5" y="-5" width="' + (row + 10) + '" height="70" fill="url(#opw)" clip-path="url(#opc' + id + ')"/></svg>'; };
+        var r = 16 / 1.18, g = '';
+        for (var n = 0; n < 20; n++) [-.13, .13].forEach(function (o) { var a = n * Math.PI / 10 + o, q = n % 2 ? r : r * 1.18; g += (g ? 'L' : 'M') + Math.cos(a) * q + ' ' + Math.sin(a) * q; });
+        g += 'z' + c(r * .4);
+        var bx = function (cls, l, wd, more, inner) { return '<div class="' + cls + '" style="left:' + l * B + 'px;top:' + -8 * B + 'px;width:' + wd * B + 'px;height:' + (H + 24) * B + 'px;' + more + '">' + inner + '</div>'; };
+        var down = function (inner) { return '<div class="n" style="left:0;top:' + 8 * B + 'px">' + inner + '</div>'; };
+        var cw = ww + 55 * u, cl = en ? wx - 45 * u : wx - 10, band = 34 * u, full = ww + 16;
+        var mark = document.createElement('div');
+        mark.className = 'm';
+        mark.style.cssText = 'left:50%;top:50%;width:0;height:0';
+        mark.innerHTML = '<div class="r" style="left:' + -row * B / 2 + 'px;top:' + -H / 2 * B + 'px;width:0;height:0"><div class="w">' +
+          word(w.b, '#EEF4F2', 0) +
+          bx('c', cl, cw, 'background:linear-gradient(to ' + (en ? 'right' : 'left') + ',rgba(11,20,22,0),#0B1416 ' + 40 * B + 'px)', '') +
+          w.d.map(function (d) { return '<div class="d">' + word(d, '#fff', 0) + '</div>'; }).join('') +
+          bx('s', wx - 8, full, 'overflow:hidden', down(metal(wx - 8, 1))) +
+          bx('l', wx - band, band, 'overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000,transparent);mask-image:linear-gradient(90deg,transparent,#000,transparent)', down(word(w.b + w.d.join(''), '#fff', wx - band))) +
+          '</div><div class="q" style="left:' + gx * B + 'px;top:' + H / 2 * B + 'px;width:0;height:0"><div class="q2"><svg viewBox="-16 -16 32 32" style="left:' + -gd / 2 * B + 'px;top:' + -gd / 2 * B + 'px;width:' + gd * B + 'px;height:' + gd * B + 'px"><path fill="url(#opg)" fill-rule="evenodd" d="' + g + '"/></svg></div></div></div>';
+        mark.style.visibility = 'hidden';
+        op.appendChild(mark);
+        var $ = function (q) { return mark.querySelector(q); };
+        var tx = function (v) { return { transform: 'translateX(' + v + 'px)' }; };
+        // ننتظر يترسم الشعار المخفي، ثم تبدأ الحركة كلها مع بعض
+        var go = function () {
+          mark.style.visibility = '';
+          t0 = performance.now();
+          var A = function (el, k, at, ms, ease) { var a = el.animate(k, { delay: at, duration: ms, easing: ease || 'linear', fill: 'both' }); a.playbackRate = RATE; anims.push(a); return a; };
+          bits.forEach(function (el, n) {
+            var k = [];
+            for (var j = 0; j <= 24; j++) { var v = cubicInOut(j / 24), o = { transform: css(spot(n, v)), opacity: 1 - Math.min(1, Math.max(0, (v - .85) / .15)) }; k.push(o); }
+            A(el, k, n * 30, 520);
+          });
+          var shift = (row / 2 - gx) * B, full2 = full * B, b2 = band * B, run = (ww + band) * B;
+          A($('.q'), [{ opacity: 0, transform: 'scale(.6) rotate(-2rad)' }, { opacity: 1, transform: 'none' }], 500, 300, OUT);
+          A($('.r'), [tx(shift), tx(0)], 750, 450, IO);
+          A($('.q2'), [{ transform: 'rotate(' + shift / (gd / 2 * B) + 'rad)' }, { transform: 'none' }], 750, 450, IO);
+          A($('.w'), [{ opacity: 0 }, { opacity: 1 }], 750, 1);
+          var cover = $('.c');
+          A(cover, [tx(0), tx(dir * (ww + 60) * B)], 750, 450, IO);
+          [].forEach.call(mark.querySelectorAll('.d'), function (el, n) {
+            A(el, [{ opacity: 0, transform: 'translateY(' + (n >= 5 ? 12 : -14) * u * B + 'px)' }, { opacity: 1, transform: 'none' }], 1010 + n * 35, 220, ARR);
+          });
+          var sh = 'cubic-bezier(.37,0,.63,1)';
+          A($('.s'), [tx(-dir * full2), tx(0)], 1150, 400, sh);
+          A($('.s .n'), [tx(dir * full2), tx(0)], 1150, 400, sh);
+          var f = en ? 0 : run + b2 * 0, u = en ? run : 0;
+          A($('.l'), [tx(f), tx(u)], 1150, 400, sh);
+          A($('.l .n'), [tx(-f), tx(-u)], 1150, 400, sh);
+          A($('.l'), [{ opacity: 0 }, { opacity: 1, offset: .02 }, { opacity: 1, offset: .9 }, { opacity: 0 }], 1150, 400);
+          A(cover, [{ opacity: 1 }, { opacity: 0 }], 1300, 1);
+          var rect = op.getBoundingClientRect();
+          // الصف في وسط الشاشة، ووسط الكلمة ينزل على كلمة الرأس؛ الترس يختفي في أول 60% من الهبوط
+          var to = has ? 'translate(' + (x - rect.width / 2 - wc) + 'px,' + (y - rect.height / 2) + 'px) scale(' + 1 / B + ')' : 'scale(.9)';
+          var last = A(mark, [{ transform: 'none', opacity: 1 }, { transform: to, opacity: has ? 1 : 0 }], 1550, 450, IO);
+          if (has) A($('.q2'), [{ opacity: 1 }, { opacity: 0 }], 1550, 270, 'ease-out');
+          A(op.firstChild, [{ opacity: 1 }, { opacity: 0 }], 1730, 270, 'ease-in-out');
+          if (skip) hurry();
+          // من بداية الهبوط الشاشة تحتها تستقبل اللمس
+          last.ready.then(function () { var k = setInterval(function () { if (last.currentTime >= 1550) { op.style.pointerEvents = 'none'; clearInterval(k); } }, 60); });
+          last.onfinish = function () { done(); setTimeout(remove, 160); };
+        };
+        requestAnimationFrame(function () { setTimeout(function () { if (held) start = go; else go(); }, 30); });
+      }
+    })();
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
