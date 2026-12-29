@@ -1,20 +1,20 @@
 {
-  "updated": { "ar": "آخر تحديث: 14 ديسمبر 2026", "en": "Last updated: 14 December 2026" },
+  "updated": { "ar": "آخر تحديث: 28 ديسمبر 2026", "en": "Last updated: 28 December 2026" },
   "privacy": {
     "title": { "ar": "سياسة الخصوصية", "en": "Privacy policy" },
     "sections": [
       {
         "h": { "ar": "وش نجمع", "en": "What we collect" },
         "b": {
-          "ar": "رقم جوالك للدخول، والرسائل بينك وبين الطرف الثاني، والبلاغات ورسائل الدعم اللي ترسلها.\nوإذا كنت صاحب تشليح: اسم التشليح ومدينته وحيّه ودوامه ورقم الواتساب ورابط الموقع، والقطع والصور اللي تنشرها، ورقم السجل التجاري لو طلبت التوثيق.\nسيارتك المحفوظة وتنبيهاتك تبقى على جوالك وما توصلنا.",
-          "en": "Your mobile number for sign-in, the messages between you and the other side, and the reports and support messages you send.\nIf you own a scrapyard: its name, city, district, hours, WhatsApp number and map link, the parts and photos you publish, and your commercial registration number if you ask to be verified.\nYour saved car and alerts stay on your phone and never reach us."
+          "ar": "المشتري: اسمك وبريدك من حساب Google اللي تدخل به، ورقم جوالك اللي تكتبه بنفسك. التشليح: رقم جوالك للدخول.\nالجميع: الرسائل بينك وبين الطرف الثاني، والبلاغات ورسائل الدعم اللي ترسلها.\nوإذا كنت صاحب تشليح: اسم التشليح ومدينته وحيّه ودوامه ورقم الواتساب ورابط الموقع، والقطع والصور اللي تنشرها، ورقم السجل التجاري لو طلبت التوثيق.\nسيارتك المحفوظة وتنبيهاتك تبقى على جوالك وما توصلنا.",
+          "en": "Buyers: your name and email from the Google account you sign in with, and the mobile number you type yourself. Scrapyards: your mobile number for sign-in.\nEveryone: the messages between you and the other side, and the reports and support messages you send.\nIf you own a scrapyard: its name, city, district, hours, WhatsApp number and map link, the parts and photos you publish, and your commercial registration number if you ask to be verified.\nYour saved car and alerts stay on your phone and never reach us."
         }
       },
       {
         "h": { "ar": "ليش نستخدمها", "en": "Why we use it" },
         "b": {
-          "ar": "عشان تدخل حسابك، وتوصل رسائلك، وتظهر قطع التشليح للمشترين، ونراجع البلاغات وطلبات التوثيق. ما نبيع بياناتك وما نستخدمها للإعلانات.",
-          "en": "To sign you in, deliver your messages, show scrapyard parts to buyers, and review reports and verification requests. We do not sell your data or use it for advertising."
+          "ar": "عشان تدخل حسابك، وتوصل رسائلك، ويعرف التشليح مين يراسله من آخر 4 أرقام من رقمك، وتظهر قطع التشليح للمشترين، ونراجع البلاغات وطلبات التوثيق. ما نبيع بياناتك وما نستخدمها للإعلانات.",
+          "en": "To sign you in, deliver your messages, let the scrapyard recognise you by the last 4 digits of your number, show scrapyard parts to buyers, and review reports and verification requests. We do not sell your data or use it for advertising."
         }
       },
       {
@@ -27,8 +27,8 @@
       {
         "h": { "ar": "وين تنحفظ", "en": "Where it is stored" },
         "b": {
-          "ar": "تنحفظ عند مزوّد خوادم (Supabase) باتصال مشفّر، وقد تكون خوادمه خارج السعودية. ورمز الدخول يوصلك عن طريق مزوّد رسائل نصية. ما يستخدمون بياناتك إلا لتشغيل الخدمة.",
-          "en": "With a hosting provider (Supabase) over an encrypted connection; its servers may be outside Saudi Arabia. Sign-in codes are delivered by an SMS provider. They use your data only to run the service."
+          "ar": "تنحفظ عند مزوّد خوادم (Supabase) باتصال مشفّر، وقد تكون خوادمه خارج السعودية. ودخول المشتري يتم عن طريق Google، ورمز دخول التشليح يوصل عن طريق مزوّد رسائل نصية. ما يستخدمون بياناتك إلا لتشغيل الخدمة.",
+          "en": "With a hosting provider (Supabase) over an encrypted connection; its servers may be outside Saudi Arabia. Buyers sign in through Google, and scrapyard sign-in codes are delivered by an SMS provider. They use your data only to run the service."
         }
       },
       {
@@ -41,8 +41,8 @@
       {
         "h": { "ar": "حقوقك وحذف بياناتك", "en": "Your rights and deletion" },
         "b": {
-          "ar": "تقدر تطلب نسخة من بياناتك أو تصحيحها من «راسل الدعم». وتقدر تحذف حسابك بنفسك: حسابي ← احذف حسابي. ينحذف رقمك وتشليحك وقطعه وصوره ومحادثاتك من الخادم مباشرة، وقد تبقى في النسخ الاحتياطية فترة محدودة ثم تنمسح.",
-          "en": "You can ask for a copy or a correction through “Contact support”. You can delete your account yourself: Account → Delete my account. Your number, scrapyard, parts, photos and chats are removed from the server right away, and may remain in backups for a limited time before being erased."
+          "ar": "تقدر تطلب نسخة من بياناتك أو تصحيحها من «راسل الدعم». وتقدر تحذف حسابك بنفسك: حسابي ← احذف حسابي. ينحذف اسمك وبريدك ورقمك وتشليحك وقطعه وصوره ومحادثاتك من الخادم مباشرة، وقد تبقى في النسخ الاحتياطية فترة محدودة ثم تنمسح.",
+          "en": "You can ask for a copy or a correction through “Contact support”. You can delete your account yourself: Account → Delete my account. Your name, email, number, scrapyard, parts, photos and chats are removed from the server right away, and may remain in backups for a limited time before being erased."
         }
       },
       {
@@ -67,8 +67,8 @@
       {
         "h": { "ar": "حسابك", "en": "Your account" },
         "b": {
-          "ar": "لازم يكون عمرك 18 أو أكثر، وتدخل برقم جوال لك. أنت مسؤول عن اللي ينكتب وينتشر من حسابك، ولا تعطي رمز الدخول لأحد.",
-          "en": "You must be 18 or older and sign in with your own number. You are responsible for what is written and published from your account. Never share your sign-in code."
+          "ar": "لازم يكون عمرك 18 أو أكثر، ويكون رقم الجوال لك. المشتري يدخل بحساب Google ثم يكتب رقمه، والتشليح يدخل برقمه ورمز. أنت مسؤول عن اللي ينكتب وينتشر من حسابك، ولا تعطي رمز الدخول لأحد.",
+          "en": "You must be 18 or older and use your own mobile number. Buyers sign in with Google and then enter their number; scrapyards sign in with their number and a code. You are responsible for what is written and published from your account. Never share your sign-in code."
         }
       },
       {
@@ -128,8 +128,8 @@
       {
         "h": { "ar": "وش ينحذف", "en": "What is deleted" },
         "b": {
-          "ar": "رقم جوالك، والتشليح وسياراته وقطعه وصوره، ومحادثاتك وبلاغاتك. ينحذف مباشرة وما يرجع، وقد يبقى في النسخ الاحتياطية فترة محدودة ثم ينمسح.",
-          "en": "Your mobile number, your scrapyard with its cars, parts and photos, and your chats and reports. Deletion is immediate and permanent; backups may keep a copy for a limited time before it is erased."
+          "ar": "اسمك وبريدك من Google ورقم جوالك، والتشليح وسياراته وقطعه وصوره، ومحادثاتك وبلاغاتك. ينحذف مباشرة وما يرجع، وقد يبقى في النسخ الاحتياطية فترة محدودة ثم ينمسح.",
+          "en": "Your name and email from Google, your mobile number, your scrapyard with its cars, parts and photos, and your chats and reports. Deletion is immediate and permanent; backups may keep a copy for a limited time before it is erased."
         }
       }
     ]
