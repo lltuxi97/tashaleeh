@@ -1,7 +1,7 @@
 {
   "updated": {
-    "ar": "آخر تحديث: 28 ديسمبر 2026",
-    "en": "Last updated: 28 December 2026"
+    "ar": "آخر تحديث: 30 ديسمبر 2026",
+    "en": "Last updated: 30 December 2026"
   },
   "privacy": {
     "title": {
@@ -65,8 +65,8 @@
           "en": "Your rights and deletion"
         },
         "b": {
-          "ar": "تقدر تطلب نسخة من بياناتك أو تصحيحها من «راسل الدعم». وتقدر تحذف حسابك بنفسك: حسابي ← احذف حسابي. ينحذف اسمك وبريدك ورقمك وتشليحك وقطعه وصوره ومحادثاتك من الخادم مباشرة، وقد تبقى في النسخ الاحتياطية فترة محدودة ثم تنمسح.",
-          "en": "You can ask for a copy or a correction through “Contact support”. You can delete your account yourself: Account → Delete my account. Your name, email, number, scrapyard, parts, photos and chats are removed from the server right away, and may remain in backups for a limited time before being erased."
+          "ar": "تقدر تطلب نسخة من بياناتك أو تصحيحها من «راسل الدعم». وتقدر تحذف حسابك بنفسك: حسابي ← احذف حسابي. ينحذف اسمك وبريدك ورقمك وتشليحك وقطعه وصوره ومحادثاتك من الخادم مباشرة، وقد تبقى في النسخ الاحتياطية فترة محدودة ثم تنمسح. ولو كان حسابك موقوف أو تشليحك مخفي وقت الحذف، نحتفظ ببصمة مشفّرة من رقم جوالك وحسابك في Google إن وجد، بدون الرقم نفسه، عشان ما ينفك الإيقاف بحساب جديد. ونمسحها إذا انفك الإيقاف.",
+          "en": "You can ask for a copy or a correction through “Contact support”. You can delete your account yourself: Account → Delete my account. Your name, email, number, scrapyard, parts, photos and chats are removed from the server right away, and may remain in backups for a limited time before being erased. If your account is suspended or your scrapyard is hidden when you delete, we keep an encrypted fingerprint of your phone number and your Google account, if any, not the number itself, so a new account does not lift the suspension. We erase it if the suspension is lifted."
         }
       },
       {
@@ -201,8 +201,8 @@
           "en": "What is deleted"
         },
         "b": {
-          "ar": "اسمك وبريدك من Google ورقم جوالك، والتشليح وسياراته وقطعه وصوره، ومحادثاتك وبلاغاتك. ينحذف مباشرة وما يرجع، وقد يبقى في النسخ الاحتياطية فترة محدودة ثم ينمسح.",
-          "en": "Your name and email from Google, your mobile number, your scrapyard with its cars, parts and photos, and your chats and reports. Deletion is immediate and permanent; backups may keep a copy for a limited time before it is erased."
+          "ar": "اسمك وبريدك من Google ورقم جوالك، والتشليح وسياراته وقطعه وصوره، ومحادثاتك وبلاغاتك. ينحذف مباشرة وما يرجع، وقد يبقى في النسخ الاحتياطية فترة محدودة ثم ينمسح. ولو كان حسابك موقوف أو تشليحك مخفي، نحتفظ ببصمة مشفّرة من رقمك وحسابك في Google إن وجد، بدون الرقم نفسه.",
+          "en": "Your name and email from Google, your mobile number, your scrapyard with its cars, parts and photos, and your chats and reports. Deletion is immediate and permanent; backups may keep a copy for a limited time before it is erased. If your account is suspended or your scrapyard is hidden, we keep an encrypted fingerprint of your number and your Google account, if any, not the number itself."
         }
       }
     ]
