@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar">
 <head>
   <!--
     If you are serving your web app in a path other than the root, change the
@@ -17,8 +17,22 @@
   <base href="/tashaleeh/">
 
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="سوق قطع غيار السيارات المستعملة من التشاليح في السعودية">
+
+  <!-- بطاقة الرابط في واتساب وغيره. الصورة لازم رابط كامل: يتبدّل مع عنوان النشر.
+       الجزء بعد # ما يوصل لواتساب، فكل الروابط لها نفس البطاقة. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="تشاليح">
+  <meta property="og:title" content="تشاليح: قطع سيارات مستعملة">
+  <meta property="og:description" content="دوّر القطعة لسيارتك وكلّم التشليح على طول">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:image" content="https://lltuxi97.github.io/tashaleeh/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="مقبض باب سيارة وكلمة تشاليح">
+  <meta name="twitter:card" content="summary_large_image">
 
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
@@ -194,9 +208,9 @@
           var sh = 'cubic-bezier(.37,0,.63,1)';
           A($('.s'), [tx(-dir * full2), tx(0)], 1150, 400, sh);
           A($('.s .n'), [tx(dir * full2), tx(0)], 1150, 400, sh);
-          var f = en ? 0 : run + b2 * 0, u = en ? run : 0;
-          A($('.l'), [tx(f), tx(u)], 1150, 400, sh);
-          A($('.l .n'), [tx(-f), tx(-u)], 1150, 400, sh);
+          var f = en ? 0 : run + b2 * 0, lEnd = en ? run : 0;
+          A($('.l'), [tx(f), tx(lEnd)], 1150, 400, sh);
+          A($('.l .n'), [tx(-f), tx(-lEnd)], 1150, 400, sh);
           A($('.l'), [{ opacity: 0 }, { opacity: 1, offset: .02 }, { opacity: 1, offset: .9 }, { opacity: 0 }], 1150, 400);
           A(cover, [{ opacity: 1 }, { opacity: 0 }], 1300, 1);
           var rect = op.getBoundingClientRect();
@@ -214,6 +228,68 @@
       }
     })();
   </script>
-  <script src="flutter_bootstrap.js" async></script>
+  <!-- لو التطبيق ما فتح: رسالة وزر إعادة فوق الانتقالة، وتنشال لو وصل أول إطار.
+       منفصلة عن سكربت الانتقالة، فتشتغل على روابط الصفحات (#/parts/…) كذلك. -->
+  <style>
+    #er{position:fixed;inset:0;z-index:10;box-sizing:border-box;padding:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;background:#0B1416;color:#EEF4F2;font:400 17px/1.5 system-ui,sans-serif;text-align:center}
+    #er p{margin:0;max-width:320px;text-wrap:balance}
+    #er button{min-height:56px;padding:0 32px;border:0;border-radius:28px;background:#EEF4F2;color:#0B1416;font:500 17px/1.2 system-ui,sans-serif;cursor:pointer}
+    #er button:active{opacity:.8}
+  </style>
+  <script>
+    (function () {
+      var box = null, opened = false, timer = 0;
+      var show = function (text) {
+        if (opened || box) return;
+        var p = document.createElement('p'), b = document.createElement('button');
+        p.textContent = text;
+        b.type = 'button';
+        b.textContent = 'حاول مرة ثانية';
+        b.onclick = function () { location.reload(); };
+        box = document.createElement('div');
+        box.id = 'er';
+        box.dir = 'rtl';
+        box.setAttribute('role', 'alert');
+        box.appendChild(p);
+        box.appendChild(b);
+        document.body.appendChild(box);
+      };
+      // المتصفح يمنع التخزين: التطبيق يطيح قبل أول إطار، فما نشغّله. القراءة تكفي
+      // للفحص، والكتابة تفشل كذلك لو المساحة مليانة بس
+      try { localStorage.getItem('x'); } catch (e) {
+        window.openingSkip();
+        show('المتصفح يمنع حفظ بيانات الموقع، والتطبيق ما يشتغل بدونها. اسمح بها من إعدادات المتصفح، أو افتح الرابط في متصفح ثاني.');
+        return;
+      }
+      var fail = function () { show('ما قدرنا نفتح التطبيق، تأكد من النت وجرّب مرة ثانية'); };
+      // ملفاتنا بس (والمحرك من gstatic): إضافات المتصفح أخطاؤها مو لنا
+      var ours = function (u) { return !!u && (u.indexOf(location.origin + '/') === 0 || u.indexOf('https://www.gstatic.com/') === 0); };
+      // capture: فشل تنزيل السكربت ما يطلع لفوق
+      addEventListener('error', function (e) {
+        var el = e.target;
+        if (el && el.tagName ? el.tagName === 'SCRIPT' && ours(el.src) : ours(e.filename)) fail();
+      }, true);
+      addEventListener('unhandledrejection', function (e) {
+        if (!/-extension:\/\//.test(String(e.reason && e.reason.stack))) fail();
+      });
+      // أول تحميل على 2 ميقا ياخذ نص دقيقة
+      timer = setTimeout(fail, 60000);
+      addEventListener('flutter-first-frame', function () {
+        opened = true;
+        clearTimeout(timer);
+        if (box) box.remove();
+        // رمز قوقل انقرأ. Supabase يشيله من الرابط لو نجح بس، ولو بقى كل تحديث
+        // للصفحة يرجّع رسالة «ما كمل الدخول»
+        var q = new URLSearchParams(location.search), found = false;
+        ['code', 'error', 'error_code', 'error_description'].forEach(function (k) {
+          if (q.has(k)) { found = true; q.delete(k); }
+        });
+        if (found) history.replaceState(history.state, '', location.pathname + (String(q) ? '?' + q : '') + location.hash);
+      });
+      var s = document.createElement('script');
+      s.src = 'flutter_bootstrap.js';
+      document.body.appendChild(s);
+    })();
+  </script>
 </body>
 </html>

@@ -1,52 +1,79 @@
 {
-  "updated": { "ar": "آخر تحديث: 28 ديسمبر 2026", "en": "Last updated: 28 December 2026" },
+  "updated": {
+    "ar": "آخر تحديث: 28 ديسمبر 2026",
+    "en": "Last updated: 28 December 2026"
+  },
   "privacy": {
-    "title": { "ar": "سياسة الخصوصية", "en": "Privacy policy" },
+    "title": {
+      "ar": "سياسة الخصوصية",
+      "en": "Privacy policy"
+    },
     "sections": [
       {
-        "h": { "ar": "وش نجمع", "en": "What we collect" },
+        "h": {
+          "ar": "وش نجمع",
+          "en": "What we collect"
+        },
         "b": {
           "ar": "المشتري: اسمك وبريدك من حساب Google اللي تدخل به، ورقم جوالك اللي تكتبه بنفسك. التشليح: رقم جوالك للدخول.\nالجميع: الرسائل بينك وبين الطرف الثاني، والبلاغات ورسائل الدعم اللي ترسلها.\nوإذا كنت صاحب تشليح: اسم التشليح ومدينته وحيّه ودوامه ورقم الواتساب ورابط الموقع، والقطع والصور اللي تنشرها، ورقم السجل التجاري لو طلبت التوثيق.\nسيارتك المحفوظة وتنبيهاتك تبقى على جوالك وما توصلنا.",
           "en": "Buyers: your name and email from the Google account you sign in with, and the mobile number you type yourself. Scrapyards: your mobile number for sign-in.\nEveryone: the messages between you and the other side, and the reports and support messages you send.\nIf you own a scrapyard: its name, city, district, hours, WhatsApp number and map link, the parts and photos you publish, and your commercial registration number if you ask to be verified.\nYour saved car and alerts stay on your phone and never reach us."
         }
       },
       {
-        "h": { "ar": "ليش نستخدمها", "en": "Why we use it" },
+        "h": {
+          "ar": "ليش نستخدمها",
+          "en": "Why we use it"
+        },
         "b": {
           "ar": "عشان تدخل حسابك، وتوصل رسائلك، ويعرف التشليح مين يراسله من آخر 4 أرقام من رقمك، وتظهر قطع التشليح للمشترين، ونراجع البلاغات وطلبات التوثيق. ما نبيع بياناتك وما نستخدمها للإعلانات.",
           "en": "To sign you in, deliver your messages, let the scrapyard recognise you by the last 4 digits of your number, show scrapyard parts to buyers, and review reports and verification requests. We do not sell your data or use it for advertising."
         }
       },
       {
-        "h": { "ar": "مين يشوف رقمك", "en": "Who sees your number" },
+        "h": {
+          "ar": "مين يشوف رقمك",
+          "en": "Who sees your number"
+        },
         "b": {
           "ar": "المشتري: التشليح يشوف آخر 4 أرقام من جوالك فقط. لو اتصلت أو راسلت واتساب من التطبيق يظهر رقمك كامل مثل أي اتصال عادي.\nالتشليح: رقم الاتصال والواتساب يظهران للجميع في صفحتك.\nإدارة تشاليح تشوف رقم من يرسل بلاغ أو رسالة دعم.",
           "en": "Buyers: the scrapyard sees only the last 4 digits of your number. If you call or use WhatsApp from the app, your full number shows as in any normal call.\nScrapyards: your phone and WhatsApp numbers are public on your page.\nTashaleeh staff can see the number of anyone who sends a report or support message."
         }
       },
       {
-        "h": { "ar": "وين تنحفظ", "en": "Where it is stored" },
+        "h": {
+          "ar": "وين تنحفظ",
+          "en": "Where it is stored"
+        },
         "b": {
           "ar": "تنحفظ عند مزوّد خوادم (Supabase) باتصال مشفّر، وقد تكون خوادمه خارج السعودية. ودخول المشتري يتم عن طريق Google، ورمز دخول التشليح يوصل عن طريق مزوّد رسائل نصية. ما يستخدمون بياناتك إلا لتشغيل الخدمة.",
           "en": "With a hosting provider (Supabase) over an encrypted connection; its servers may be outside Saudi Arabia. Buyers sign in through Google, and scrapyard sign-in codes are delivered by an SMS provider. They use your data only to run the service."
         }
       },
       {
-        "h": { "ar": "الصور والأذونات", "en": "Photos and permissions" },
+        "h": {
+          "ar": "الصور والأذونات",
+          "en": "Photos and permissions"
+        },
         "b": {
           "ar": "نطلب الكاميرا أو الصور فقط لما تضيف صورة قطعة. الصور اللي تنشرها يشوفها الجميع.",
           "en": "We ask for the camera or photos only when you add a part photo. Photos you publish are visible to everyone."
         }
       },
       {
-        "h": { "ar": "حقوقك وحذف بياناتك", "en": "Your rights and deletion" },
+        "h": {
+          "ar": "حقوقك وحذف بياناتك",
+          "en": "Your rights and deletion"
+        },
         "b": {
           "ar": "تقدر تطلب نسخة من بياناتك أو تصحيحها من «راسل الدعم». وتقدر تحذف حسابك بنفسك: حسابي ← احذف حسابي. ينحذف اسمك وبريدك ورقمك وتشليحك وقطعه وصوره ومحادثاتك من الخادم مباشرة، وقد تبقى في النسخ الاحتياطية فترة محدودة ثم تنمسح.",
           "en": "You can ask for a copy or a correction through “Contact support”. You can delete your account yourself: Account → Delete my account. Your name, email, number, scrapyard, parts, photos and chats are removed from the server right away, and may remain in backups for a limited time before being erased."
         }
       },
       {
-        "h": { "ar": "التواصل", "en": "Contact" },
+        "h": {
+          "ar": "التواصل",
+          "en": "Contact"
+        },
         "b": {
           "ar": "أي سؤال عن خصوصيتك أرسله من: حسابي ← راسل الدعم. ولو غيّرنا السياسة نحدّث التاريخ فوق.",
           "en": "Send any privacy question from Account → Contact support. If this policy changes, we update the date above."
@@ -55,78 +82,124 @@
     ]
   },
   "terms": {
-    "title": { "ar": "الشروط", "en": "Terms" },
+    "title": {
+      "ar": "الشروط",
+      "en": "Terms"
+    },
     "sections": [
       {
-        "h": { "ar": "وش هو تشاليح", "en": "What Tashaleeh is" },
+        "h": {
+          "ar": "وش هو تشاليح",
+          "en": "What Tashaleeh is"
+        },
         "b": {
           "ar": "تطبيق يعرض قطع السيارات المستعملة من التشاليح ويوصل المشتري بالتشليح. البيع والدفع والاستلام بينكم مباشرة، وتشاليح مو طرف في البيع وما يستلم فلوس.",
           "en": "An app that lists used car parts from scrapyards and connects buyers with them. The sale, payment and pickup are directly between you; Tashaleeh is not a party to the sale and takes no payment."
         }
       },
       {
-        "h": { "ar": "حسابك", "en": "Your account" },
+        "h": {
+          "ar": "حسابك",
+          "en": "Your account"
+        },
         "b": {
           "ar": "لازم يكون عمرك 18 أو أكثر، ويكون رقم الجوال لك. المشتري يدخل بحساب Google ثم يكتب رقمه، والتشليح يدخل برقمه ورمز. أنت مسؤول عن اللي ينكتب وينتشر من حسابك، ولا تعطي رمز الدخول لأحد.",
           "en": "You must be 18 or older and use your own mobile number. Buyers sign in with Google and then enter their number; scrapyards sign in with their number and a code. You are responsible for what is written and published from your account. Never share your sign-in code."
         }
       },
       {
-        "h": { "ar": "على التشليح", "en": "If you own a scrapyard" },
+        "h": {
+          "ar": "على التشليح",
+          "en": "If you own a scrapyard"
+        },
         "b": {
           "ar": "انشر قطع موجودة عندك فعلاً، بصورها وحالتها وسعرها الصحيح، ويكون مصدرها نظامي. علّم القطعة «انباعت» لما تنباع. والضمان اللي تكتبه التزام منك للمشتري.",
           "en": "List only parts you really have, with true photos, condition and price, and from a lawful source. Mark a part as sold once it is. Any warranty you state is your own commitment to the buyer."
         }
       },
       {
-        "h": { "ar": "على المشتري", "en": "If you are a buyer" },
+        "h": {
+          "ar": "على المشتري",
+          "en": "If you are a buyer"
+        },
         "b": {
           "ar": "افحص القطعة وتأكد إنها تناسب سيارتك قبل ما تدفع. «تناسب سيارتك» في التطبيق تقدير حسب الموديل والسنة، مو ضمان.",
           "en": "Check the part and make sure it fits your car before paying. “Fits your car” in the app is an estimate by model and year, not a guarantee."
         }
       },
       {
-        "h": { "ar": "الممنوع", "en": "Not allowed" },
+        "h": {
+          "ar": "الممنوع",
+          "en": "Not allowed"
+        },
         "b": {
           "ar": "القطع المسروقة أو مجهولة المصدر، والإعلانات الوهمية، والاحتيال، والإساءة والإزعاج في الرسائل، وأي شي يخالف الأنظمة في السعودية.",
           "en": "Stolen parts or parts of unknown origin, fake listings, fraud, abuse or spam in messages, and anything against the laws of Saudi Arabia."
         }
       },
       {
-        "h": { "ar": "البلاغات والإيقاف", "en": "Reports and suspension" },
+        "h": {
+          "ar": "البلاغات والإيقاف",
+          "en": "Reports and suspension"
+        },
         "b": {
           "ar": "تقدر تبلّغ عن أي قطعة أو حساب وتحظره. نراجع البلاغات، ونقدر نخفي قطعة أو نوقف حساب يخالف الشروط.",
           "en": "You can report or block any part or account. We review reports and may hide a part or suspend an account that breaks these terms."
         }
       },
       {
-        "h": { "ar": "علامة «موثّق»", "en": "The “Verified” badge" },
+        "h": {
+          "ar": "علامة «موثّق»",
+          "en": "The “Verified” badge"
+        },
         "b": {
           "ar": "تعني إننا راجعنا بيانات التشليح لما طلب التوثيق. ما تعني إننا فحصنا كل قطعة أو نضمنها.",
           "en": "It means we reviewed the scrapyard’s details when it asked to be verified. It does not mean we inspected or guarantee each part."
         }
       },
       {
-        "h": { "ar": "النظام المطبّق", "en": "Governing law" },
+        "h": {
+          "ar": "النظام المطبّق",
+          "en": "Governing law"
+        },
         "b": {
           "ar": "تخضع هذي الشروط لأنظمة المملكة العربية السعودية. ولو غيّرناها نحدّث التاريخ فوق.",
           "en": "These terms follow the laws of the Kingdom of Saudi Arabia. If they change, we update the date above."
+        }
+      },
+      {
+        "h": {
+          "ar": "حقوق الصور",
+          "en": "Photo credits"
+        },
+        "b": {
+          "ar": "صورة مقبض الباب في شاشة الدخول وصورة الرابط: Shixart1985 من ويكيميديا كومنز، برخصة CC BY 2.0 (creativecommons.org/licenses/by/2.0). عدّلنا ألوانها وقصّتها.",
+          "en": "Door handle photo on the sign-in screen and the link card: Shixart1985, Wikimedia Commons, CC BY 2.0 (creativecommons.org/licenses/by/2.0). Colours and crop changed."
         }
       }
     ]
   },
   "delete-account": {
-    "title": { "ar": "حذف الحساب", "en": "Delete your account" },
+    "title": {
+      "ar": "حذف الحساب",
+      "en": "Delete your account"
+    },
     "sections": [
       {
-        "h": { "ar": "من التطبيق", "en": "From the app" },
+        "h": {
+          "ar": "من التطبيق",
+          "en": "From the app"
+        },
         "b": {
           "ar": "افتح تطبيق تشاليح ← حسابي ← احذف حسابي، ثم أكّد.",
           "en": "Open Tashaleeh → Account → Delete my account, then confirm."
         }
       },
       {
-        "h": { "ar": "وش ينحذف", "en": "What is deleted" },
+        "h": {
+          "ar": "وش ينحذف",
+          "en": "What is deleted"
+        },
         "b": {
           "ar": "اسمك وبريدك من Google ورقم جوالك، والتشليح وسياراته وقطعه وصوره، ومحادثاتك وبلاغاتك. ينحذف مباشرة وما يرجع، وقد يبقى في النسخ الاحتياطية فترة محدودة ثم ينمسح.",
           "en": "Your name and email from Google, your mobile number, your scrapyard with its cars, parts and photos, and your chats and reports. Deletion is immediate and permanent; backups may keep a copy for a limited time before it is erased."
